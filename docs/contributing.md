@@ -4,6 +4,8 @@ Contributors should commit and push as often as possible because it reduces the 
 
 Here is an example work flow:
 ```bash
+# begin work by pulling from origin/main to prevent desynchronization
+git pull --ff-only
 # create new branch to work on, isolated from the main branch
 git switch -c feature-branch
 # Make changes
