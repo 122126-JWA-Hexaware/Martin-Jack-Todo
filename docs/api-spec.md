@@ -19,10 +19,10 @@ Redirects to the todo component.
 
 ## Spring Endpoints
 ### Login
-Location: "/api/auth/login"
+Location: POST "/api/auth/login"
 
 ### Register
-Location: "/api/auth/register"
+Location: POST "/api/auth/register"
 
 ### Todos
 Location: "/api/todos"
