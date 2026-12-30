@@ -4,13 +4,13 @@ erDiagram
     TODO ||--o{ TODO : subtasks
 
     USER {
-        INTEGER id PK
+        BIGINT id PK
         STRING username
         STRING password_hash
     }
     TODO {
-        INTEGER id PK
+        BIGINT id PK
         STRING task
-        INTEGER? parent_task FK
+        BIGINT? parent_task FK
     }
 ```
