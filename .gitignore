@@ -5,9 +5,14 @@
 /tmp
 /out-tsc
 /bazel-out
+/frontend/dist
+/frontend/tmp
+/frontend/out-tsc
+/frontend/bazel-out
 
 # Node
 /node_modules
+/frontend/node_modules
 npm-debug.log
 yarn-error.log
 
@@ -34,12 +39,17 @@ application-local.properties
 
 # Miscellaneous
 /.angular/cache
+/frontend/.angular/cache
 .sass-cache/
 /connect.lock
+/frontend/connect.lock
 /coverage
+/frontend/coverage
 /libpeerconnection.log
+/frontend/libpeerconnection.log
 testem.log
 /typings
+/frontend/typings
 __screenshots__/
 
 # System files
