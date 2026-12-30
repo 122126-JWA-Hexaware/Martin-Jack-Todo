@@ -6,11 +6,11 @@ erDiagram
     USER {
         BIGINT id PK
         STRING username
-        STRING password_hash
+        STRING passwordHash
     }
     TODO {
         BIGINT id PK
         STRING task
-        BIGINT? parent_task FK
+        BIGINT? parentTask FK
     }
 ```
