@@ -20,9 +20,11 @@ Redirects to the todo component.
 ## Spring Endpoints
 ### Login
 Location: POST "/api/auth/login"
+User sends a User object containing the username and password unhashed. Server responds with success or failure types. Success grants the user an authorization token.
 
 ### Register
 Location: POST "/api/auth/register"
+User sends a User object containing the username and password unhashed. Server responds with success or failure types. Success grants the user an authorization token.
 
 ### Todos
 Location: "/api/todos"
