@@ -29,6 +29,9 @@ yarn-error.log
 !.vscode/mcp.json
 .history/*
 
+# Secrets
+application-local.properties
+
 # Miscellaneous
 /.angular/cache
 .sass-cache/
