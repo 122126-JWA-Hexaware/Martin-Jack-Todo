@@ -41,7 +41,6 @@ Dat->>Dao: Return id of new task
 Dao->>Serv: Forward new id
 Serv->>Api: Format id into new todo object
 Api->>Req: Return 200 & JSON of new todo
-end
 ```
 ## DELETE on "/api/todos"
 ```mermaid
