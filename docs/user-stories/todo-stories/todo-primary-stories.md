@@ -33,7 +33,7 @@ participant Dat@{ "type" : "database" } as Database
 Req->>Api: Request POST new todo
 Note over Req, Api: ref authentication-story
 Note over Req, Dat: ref user-verification-story
-Note over Req, Con: ref http-validation-story
+Note over Req, Api: ref http-validation-story
 Api->>Serv: Well-formed request hand-off
 Serv->>Dao: Request save of new todo
 Dao->>Dat: Request storage of todo
@@ -54,7 +54,7 @@ participant Dat@{ "type" : "database" } as Database
 Req->>Api: Request DELETE completed Todos
 Note over Req, Api: ref authentication-story
 Note over Req, Dat: ref user-verification-story
-Note over Req, Con: ref http-validation-story
+Note over Req, Api: ref http-validation-story
 Api->>Serv: Well-formed request hand-off
 Serv->>Dao: Request delete of completed todos
 Dao->>Dat: Forward request
