@@ -7,7 +7,7 @@ sequenceDiagram
     participant UserRepository as User Repository
     participant PostgreSQL as PostgreSQL
 
-    rect rgb(240, 249, 255)
+    rect
     Note over Client,PostgreSQL: Registration Flow
     Client->>AngularApp: Enter username & password
     AngularApp->>SpringBootAPI: POST /auth/register {username, password}
